@@ -51,35 +51,60 @@
 
 ## 👾 Who Am I?
 
-```python
-class MrAHacker:
+<div align="center">
 
-    name        = "Mr-A-Hacker"
-    age         = 14
-    role        = "Cybersecurity Engineer & AI Builder"
-    location    = "United States 🇺🇸"
-    website     = "viora-ai.onrender.com"
-    discord     = "discord.gg/ag976zex"
-    email       = "abdullahlababidi70@gmail.com"
+<img src="https://img.shields.io/badge/Mr--A--Hacker-0d1117?style=for-the-badge&logo=github&logoColor=00ff41&labelColor=0d1117" height="35"/>
 
-    currently_building = [
-        "Viora AI 2  — offline voice assistant for Raspberry Pi",
-        "Pocket AI v2 — lightweight personal AI",
-        "BuzzTube4    — next-gen video platform",
-        "Flask RTSP   — browser-native IP camera streaming",
-    ]
+<br/><br/>
 
-    skills = [
-        "Python", "Flask", "AI/ML", "OpenCV",
-        "Cybersecurity", "Raspberry Pi", "Linux",
-        "HTML/CSS", "JavaScript", "C++", "Arduino",
-    ]
+| | |
+|:---:|:---|
+| 🧑 **Name** | Mr-A-Hacker |
+| 🎂 **Age** | 14 |
+| ⚙️ **Role** | Cybersecurity Engineer & AI Builder |
+| 📍 **Location** | United States 🇺🇸 |
+| 🌐 **Website** | [viora-ai.onrender.com](https://viora-ai.onrender.com) |
+| 💬 **Discord** | [discord.gg/ag976zex](https://discord.gg/ag976zex) |
+| 📧 **Email** | abdullahlababidi70@gmail.com |
 
-    mindset = "Build first. Ask questions later. Ship everything."
+</div>
 
-    def motto(self):
-        return "Age is just a number. Code is power."
-```
+<br/>
+
+### 🔨 Currently Building
+
+> 🤖 **Viora AI 2** — offline voice assistant for Raspberry Pi  
+> 📦 **Pocket AI v2** — lightweight personal AI  
+> 📺 **BuzzTube4** — next-gen video platform  
+> 🎥 **Flask RTSP** — browser-native IP camera streaming  
+
+<br/>
+
+### ⚡ Skills
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000?style=flat-square&logo=flask&logoColor=white)
+![AI/ML](https://img.shields.io/badge/AI%2FML-ff0066?style=flat-square)
+![OpenCV](https://img.shields.io/badge/OpenCV-5c3ee8?style=flat-square&logo=opencv&logoColor=white)
+![Cybersecurity](https://img.shields.io/badge/Cybersecurity-00ff41?style=flat-square&logo=hackthebox&logoColor=black)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-a22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-fcc624?style=flat-square&logo=linux&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599c?style=flat-square&logo=cplusplus&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979d?style=flat-square&logo=arduino&logoColor=white)
+
+</div>
+
+<br/>
+
+<div align="center">
+
+> 💡 *"Build first. Ask questions later. Ship everything."*  
+> 🔥 ***Age is just a number. Code is power.***
+
+</div>
 
 ---
 
