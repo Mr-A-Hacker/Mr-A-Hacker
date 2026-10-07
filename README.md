@@ -1,3 +1,8 @@
+> ## 👋 Start Here
+> The GitHub profile repository. **For users:** this README is the main introduction to Mr-A-Hacker's projects and development work.
+
+---
+
 <div align="center">
 
 # 👋 Hey, I'm Mr-A-Hacker
